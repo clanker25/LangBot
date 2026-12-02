@@ -1,0 +1,34 @@
+{
+    "ai": {
+        "runner": {
+            "group-context": "member",
+            "id": "",
+            "expire-time": 1
+        },
+        "runner_config": {}
+    },
+    "speech": {
+        "speech-recognition": {
+            "enable": false,
+            "model": "",
+            "max-duration": 60,
+            "keep-original-voice": false,
+            "on-failure": "notify"
+        },
+        "text-to-speech": {
+            "enable": true,
+            "model": "",
+            "trigger": "voice-input-only",
+            "output": "voice-only",
+            "max-text-length": 500,
+            "voice": "",
+            "on-failure": "fallback"
+        }
+    },
+    "output": {
+        "misc": {
+            "track-function-calls": true,
+            "remove-think": false
+        }
+    }
+}

@@ -1,0 +1,9 @@
+{
+  "documents": 110,
+  "test_queries": 60,
+  "seed": 20261119,
+  "workers": 0,
+  "warmup_queries": 8,
+  "request_timeout_seconds": 20,
+  "index_timeout_seconds": 130
+}
